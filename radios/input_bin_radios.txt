@@ -1,0 +1,5 @@
+COD = 1
+POP=10
+DIM=56	
+
+BIN
